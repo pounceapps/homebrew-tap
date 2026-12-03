@@ -1,6 +1,6 @@
 cask "pouncemcp" do
-  version "0.10.4"
-  sha256 "dec1e93dfbf2179ecd4b9573001bf05d24e16f01a3b901b69bf0c5244302dc54"
+  version "0.11.0"
+  sha256 "ca99735b4d19a3d41856cb277106ce9156cb65cf8b9ce4baf51db4a69bf014c9"
 
   url "https://github.com/pounceapps/downloads/releases/download/pouncemcp-v#{version}/PounceMCP-#{version}.dmg"
   name "PounceMCP"
