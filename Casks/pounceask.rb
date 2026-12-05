@@ -18,7 +18,7 @@ cask "pounceask" do
   auto_updates false
   # Apple Intelligence: Apple silicon and macOS 26
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "PounceAsk.app"
 
