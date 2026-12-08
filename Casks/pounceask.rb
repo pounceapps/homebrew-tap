@@ -1,9 +1,9 @@
-# The Homebrew cask for PounceAsk (a template: scripts/release-pounceask.sh fills in 0.1.0 and e88bd667af4ee5b2bc87d6dff2a578d8e213bd3301a9961e95e1eae90884bab9 and
+# The Homebrew cask for PounceAsk (a template: scripts/release-pounceask.sh fills in 0.2.0 and 96290d5e9b9ab448b82777b3d3919ff0c1997d78a883c2d37ae7122a07332d62 and
 # pushes it to pounceapps/homebrew-tap). Kept here, not hand-edited in the tap: each release rewrites it.
 #   brew install --cask pounceapps/tap/pounceask
 cask "pounceask" do
-  version "0.1.0"
-  sha256 "e88bd667af4ee5b2bc87d6dff2a578d8e213bd3301a9961e95e1eae90884bab9"
+  version "0.2.0"
+  sha256 "96290d5e9b9ab448b82777b3d3919ff0c1997d78a883c2d37ae7122a07332d62"
 
   url "https://github.com/pounceapps/downloads/releases/download/pounceask-v#{version}/PounceAsk-#{version}.dmg"
   name "PounceAsk"
