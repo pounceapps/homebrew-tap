@@ -1,6 +1,6 @@
 cask "pounceterm" do
-  version "0.9.0"
-  sha256 "9ec570b37a0f4c429cafb30f13035e6254e2b61bc50521294ab695094660d278"
+  version "0.10.0"
+  sha256 "9e22f05a42b8d9f6fc9c0b75864d9ce897ba113b7e5ba1b679e3c547b0452cd2"
 
   url "https://github.com/pounceapps/downloads/releases/download/pounceterm-v#{version}/PounceTERM-#{version}.dmg"
   name "PounceTERM"
