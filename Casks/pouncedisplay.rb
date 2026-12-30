@@ -1,9 +1,9 @@
-# The Homebrew cask for PounceDisplay (a template: scripts/release-mac.sh fills in 0.1.0 and ee4bb6b27223cc1fe183cd1eb5b519d6b7de3615ce0f23f3937256d9bcf6eaf1
+# The Homebrew cask for PounceDisplay (a template: scripts/release-mac.sh fills in 0.2.0 and 6c729edb78ee3c067321a9d8798a463b07d1ed0e5485a9f7378d5792aea50330
 # and writes dist/pouncedisplay.rb; scripts/publish.sh pushes it to pounceapps/homebrew-tap).
 #   brew install --cask pounceapps/tap/pouncedisplay
 cask "pouncedisplay" do
-  version "0.1.0"
-  sha256 "ee4bb6b27223cc1fe183cd1eb5b519d6b7de3615ce0f23f3937256d9bcf6eaf1"
+  version "0.2.0"
+  sha256 "6c729edb78ee3c067321a9d8798a463b07d1ed0e5485a9f7378d5792aea50330"
 
   url "https://github.com/pounceapps/downloads/releases/download/pouncedisplay-v#{version}/PounceDisplay-#{version}.dmg"
   name "PounceDisplay"
