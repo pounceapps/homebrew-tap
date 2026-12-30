@@ -1,9 +1,9 @@
-# The Homebrew cask for PounceHub (a template: scripts/release-mac.sh fills in 0.2.0 and 09444b821a791df35a414d9ace3dd73f0a5e0efbdf3b30df9bdc16645cdb2978
+# The Homebrew cask for PounceHub (a template: scripts/release-mac.sh fills in 0.2.1 and 8607074ca5799f2462beee262f3de2f4eb66090a1a77817774ea3dbb202a68bc
 # and writes dist/pouncehub.rb; scripts/publish.sh pushes it to pounceapps/homebrew-tap).
 #   brew install --cask pounceapps/tap/pouncehub
 cask "pouncehub" do
-  version "0.2.0"
-  sha256 "09444b821a791df35a414d9ace3dd73f0a5e0efbdf3b30df9bdc16645cdb2978"
+  version "0.2.1"
+  sha256 "8607074ca5799f2462beee262f3de2f4eb66090a1a77817774ea3dbb202a68bc"
 
   url "https://github.com/pounceapps/downloads/releases/download/pouncehub-v#{version}/PounceHub-#{version}.dmg"
   name "PounceHub"
