@@ -1,6 +1,6 @@
 cask "pouncecode" do
-  version "0.9.0"
-  sha256 "2ad089bff480487737787007f98d157766a8e8fd5a58283077c3191b134c790c"
+  version "0.9.1"
+  sha256 "40af2aef218144038a5eb6105cf11bb88defea4a8eaa1fde8176689db680bc53"
 
   url "https://github.com/pounceapps/downloads/releases/download/pouncecode-v#{version}/PounceCode-#{version}.dmg"
   name "PounceCode"
