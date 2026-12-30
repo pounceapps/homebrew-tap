@@ -1,9 +1,9 @@
-# The Homebrew cask for PounceAccounts (a template: scripts/release-mac.sh fills in 0.2.2 and 5c62a3b1afb451c0f2060c781f2ffdc8eafe889f513ddc79d994d630b914bdef
+# The Homebrew cask for PounceAccounts (a template: scripts/release-mac.sh fills in 0.2.3 and 620a69dcae1b4aef9177ac49ed5bd74ee8067c489d56a9d59701c27b4615b5c3
 # and writes dist/pounceaccounts.rb; scripts/publish.sh pushes it to pounceapps/homebrew-tap).
 #   brew install --cask pounceapps/tap/pounceaccounts
 cask "pounceaccounts" do
-  version "0.2.2"
-  sha256 "5c62a3b1afb451c0f2060c781f2ffdc8eafe889f513ddc79d994d630b914bdef"
+  version "0.2.3"
+  sha256 "620a69dcae1b4aef9177ac49ed5bd74ee8067c489d56a9d59701c27b4615b5c3"
 
   url "https://github.com/pounceapps/downloads/releases/download/pounceaccounts-v#{version}/PounceAccounts-#{version}.dmg"
   name "PounceAccounts"
