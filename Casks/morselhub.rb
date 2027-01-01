@@ -7,6 +7,8 @@ cask "morselhub" do
   desc "AI message hub — connects iMessage, RetroCode & webhooks to Claude"
   homepage "https://pounceapps.com/morselhub"
 
+  deprecate! date: "2027-01-01", because: :discontinued
+
   auto_updates false
   depends_on macos: :monterey
 
