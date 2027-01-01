@@ -1,6 +1,6 @@
 cask "pouncepad" do
-  version "0.4.5"
-  sha256 "ddd40619461bc896a1e94fe0156eeea6db9d9cb877f926c80b46fc4050b205f6"
+  version "0.4.6"
+  sha256 "d870fdbde61e3e6c1de11152d79a9013afcf7bd2a5b1e90820672ce1e46bfcbd"
 
   url "https://github.com/pounceapps/downloads/releases/download/pouncepad-v#{version}/PouncePad-#{version}.dmg"
   name "PouncePad"
