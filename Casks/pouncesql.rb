@@ -1,6 +1,6 @@
 cask "pouncesql" do
-  version "0.4.3"
-  sha256 "8dda716e583ed83504f26d5b7610d2a814fa026b9e9d90f0e00e9aa7f6622d69"
+  version "0.4.4"
+  sha256 "2853a8f5f105fece55397d0ee86475e5bc4392da0eac26f5884560a5047e39ab"
 
   url "https://github.com/pounceapps/downloads/releases/download/pouncesql-v#{version}/PounceSQL-#{version}.dmg"
   name "PounceSQL"
