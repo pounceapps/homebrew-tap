@@ -1,6 +1,6 @@
 cask "retrocode" do
-  version "2.0.0"
-  sha256 "28837009cbce7205857818cf5d980bb4a91730e4c60e58c3e4da31d73646bb94"
+  version "2.0.1"
+  sha256 "19a650673cc45863d31e590674b4d185301d8917375e36ec2bd0a7b78a40b94c"
 
   url "https://github.com/pounceapps/downloads/releases/download/retrocode-v#{version}/RetroCode-#{version}.dmg"
   name "RetroCode"
