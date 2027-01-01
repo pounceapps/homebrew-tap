@@ -1,10 +1,10 @@
 cask "retrocode" do
-  version "1.4.4"
-  sha256 "7a949280f864a7884ed3e0999bdaf75fe5ebe59c48e89dd17af8a541a6120a94"
+  version "2.0.0"
+  sha256 "28837009cbce7205857818cf5d980bb4a91730e4c60e58c3e4da31d73646bb94"
 
   url "https://github.com/pounceapps/downloads/releases/download/retrocode-v#{version}/RetroCode-#{version}.dmg"
   name "RetroCode"
-  desc "Retro desktop IDE — 8-bit Assembly & TRS-80 BASIC with a modern editor and AI"
+  desc "Learn retro coding: 1980s BASIC and 8-bit assembly, with a free on-device AI helper"
   homepage "https://pounceapps.com/retrocode"
 
   auto_updates false
